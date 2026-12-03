@@ -1,4 +1,4 @@
-# diffci-com
+# DiffCI
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,31 +66,44 @@
 
 DiffCI provides change‑aware continuous‑integration analysis and test selection tooling. It offers an open‑core CLI and hosted service that measures CI waste by identifying impacted tests and jobs after code changes, enabling developers to run only necessary tests while preserving full‑run safety. The project is open‑source, with a commercial SaaS offering for larger teams, and integrates with GitHub Actions, npm, and AI agents to optimize CI cost and reliability.
 
-**Areas:** Company · CI · TestSelection · OpenSource · SaaS
+**Areas:** Company · CI · Test Selection · Open Source · Software-as-a-Service
 
-## diffci-com on APIs.io
+## DiffCI on APIs.io
 
-Everything profiled for diffci-com is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/diffci-com/](https://apis.io/providers/diffci-com/)** — or go straight to one of the APIs or properties below.
+Everything profiled for DiffCI is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/diffci-com/](https://apis.io/providers/diffci-com/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (2)
 
 - [DiffCI API](https://apis.io/apis/diffci-com/diffci-api/) — DiffCI provides AI‑agent enabled CI analysis APIs as described in their documentation.
+- [DiffCI MCP Server](https://apis.io/apis/diffci-com/diffci-mcp-server/) — Remote streamable-HTTP MCP server (registry name io.github.DiffCI/diffci) giving AI coding agents affected-test validation plans, CI report interpretation…
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [diffci-com-mcp.yml](https://apis.io/servers/diffci-com/diffci-com-mcp-yml/)
+
 #### Overlays (1)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Diffci Com Overlay](https://apis.io/overlays/diffci-com/diffci-com-overlay/)
+- [DiffCI Overlay](https://apis.io/overlays/diffci-com/diffci-com-overlay/)
 
 #### Security (1)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Diffci Com Domain Security](https://apis.io/security/diffci-com/diffci-com-domain-security/)
+- [DiffCI Domain Security](https://apis.io/security/diffci-com/diffci-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [DiffCI Plans Pricing](https://apis.io/plans/diffci-com/diffci-com-plans-pricing/)
 
 ## Where to find this API
 
@@ -99,23 +112,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://diffci.com/)
 - [Documentation](https://diffci.com/guides)
 - [Getting started](https://diffci.com/mcp-server)
+- [Pricing](https://diffci.com/pricing)
+- [Changelog](https://github.com/DiffCI/core/releases)
 - [Terms of service](https://diffci.com/terms)
 - [GitHub](https://github.com/DiffCI)
 
 ## API Evangelist rating
 
-**Kin Score 13.4** — emerging · rubric 0.25.0 · scored 2026-10-30
+**Kin Score 25.6** — emerging · rubric 0.30.0 · scored 2026-12-02
 
 | Facet | Score |
 |---|---|
-| Discoverability | 56.7 |
+| Discoverability | 66.7 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 5.3 |
-| Developer ergonomics | 28.6 |
-| Access clarity | 10.5 |
+| Operational transparency | 19.0 |
+| Developer ergonomics | 35.7 |
+| Access clarity | 54.9 |
 
-**Agent readiness 3.1** — human-only
+**Agent readiness 6.2** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -130,7 +145,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Rate Limit Signal | — |
 | Event Surface Described | — |
 | Agent Skills | — |
-| Well Known Catalog | — |
+| Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
@@ -140,8 +155,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 9.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 3.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/diffci-com/](https://apis.io/providers/diffci-com/).
 
@@ -149,7 +169,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for diffci-com: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for DiffCI: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
